@@ -6,7 +6,7 @@ Final-year B.Tech Computer Science student from Bhopal, India. I design games an
 
 | Project | What it is | Status |
 |---|---|---|
-| [Prism](https://github.com/araya-code/Prism) | Offline study, coding and file-tool app for students, with a local AI tutor | Windows release 0.2.2 |
+| [Prism](https://github.com/araya-code/Prism) | Offline study, coding and file-tool app for students, with a local AI tutor | Windows release 0.2.3 |
 | [polyzero](https://github.com/araya-code/polyzero) | Builds low-poly 3D models as editable programs for Blender | Early research |
 | [Portfolio](https://github.com/araya-code/portfolio) | Three playable games and their design reports | Playable builds |
 
